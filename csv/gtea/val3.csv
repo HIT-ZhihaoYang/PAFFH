@@ -1,0 +1,3 @@
+featureI3D,skeleton,label,boundary
+/home/hityzh/project/dataset/V&STAS/gtea/MMfeatures/I3D/S2_Coffee_C1.npy,/home/hityzh/project/dataset/V&STAS/gtea/MMfeatures/skeleton/S2_Coffee_C1.npy,/home/hityzh/project/dataset/V&STAS/gtea/gt_arr/S2_Coffee_C1.npy,/home/hityzh/project/dataset/V&STAS/gtea/gt_boundary_arr/S2_Coffee_C1.npy
+/home/hityzh/project/dataset/V&STAS/gtea/MMfeatures/I3D/S4_Peanut_C1.npy,/home/hityzh/project/dataset/V&STAS/gtea/MMfeatures/skeleton/S4_Peanut_C1.npy,/home/hityzh/project/dataset/V&STAS/gtea/gt_arr/S4_Peanut_C1.npy,/home/hityzh/project/dataset/V&STAS/gtea/gt_boundary_arr/S4_Peanut_C1.npy

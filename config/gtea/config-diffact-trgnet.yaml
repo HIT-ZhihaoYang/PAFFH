@@ -1,0 +1,41 @@
+dataset: gtea
+dataset_dir: /home/hityzh/project/dataset/V&STAS
+csv_dir: ./csv
+split: 1
+vid_branch: DiffAct
+skel_branch: TRGNet
+pretrained_i3d: true
+pretrained_skel: false
+
+in_channel: 6
+n_features: 64
+n_layers: 10
+n_refine_layers: 10
+n_stages_asb: 4
+n_stages_brb: 4
+SFI_layer:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+
+batch_size: 1
+max_epoch: 120
+learning_rate: 0.001
+weight_decay: 0.0
+num_workers: 4
+
+tmse: true
+tmse_weight: 0.15
+gstmse: false
+gstmse_weight: 1.0
+lambda_b: 0.1
+lambda_contrast: 0.5
+lambda_decoupled: 1.0
+lambda_kd: 0.5
+boundary_th: 0.5

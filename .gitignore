@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+/data/
+/weights/
+/result/
+*.prm
+*.pth
+*.model
+*.pt
+*.log

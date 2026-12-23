@@ -1,0 +1,5 @@
+torch>=1.10
+numpy>=1.21
+PyYAML>=5.4
+tqdm>=4.60
+pandas
