@@ -1,6 +1,6 @@
 # PAFFH
 
-**Prototype-Guided Asymmetric Fusion and Feature Hallucination for Multimodal Temporal Action Segmentation under Incomplete Streams**
+**Prototype-Guided Asymmetric Fusion and Feature Hallucination for Multimodal Temporal Action Segmentation Under Incomplete Streams**
 
 PAFFH segments actions in untrimmed videos using precomputed RGB and skeleton features. The [model](paffh/models/paffh.py) combines prototype-guided feature decoupling, asymmetric fusion and feature hallucination.
 
@@ -32,7 +32,10 @@ python -m pip install -r requirements.txt
 | `embeddings/` | Eight action and joint embedding arrays | Training and evaluation |
 | `runs/` | New checkpoints, logs and evaluation scores created by the examples below | Local runs |
 
-A source-only Git checkout excludes `result/` and `weights/`. Copy the required directories from the model bundle into the repository root. A full PAFFH checkpoint already includes both encoders.
+Both [`result/`](result/) and [`weights/`](weights/) are included when you clone this repository. No separate checkpoint download is required.
+
+- **Evaluation** uses a full PAFFH checkpoint from `result/`. It contains both encoders.
+- **Training** loads single-stream checkpoints from `weights/` for the branches enabled by `pretrained_i3d` and `pretrained_skel` in the YAML.
 
 Each `result/<dataset>/<RGB>-<skeleton>/splitN/` directory contains one released `.prm` file. The fold number `N` matches `split` in the YAML.
 
@@ -174,6 +177,21 @@ The masking rate is fixed at 0.5. Omit `--train-missing` to disable simulated ma
 
 A masked training run adds a subdirectory such as `train_missing_skel_0.5/` below its split directory. Use the same `--train-missing` selection for evaluation to locate the checkpoint. The test set keeps all available streams unless you explicitly change `--test-mode`.
 
+## Citation
+
+If you use PAFFH in your research, please cite our paper.
+
+```bibtex
+@inproceedings{yang2027paffh,
+  title     = {{Prototype-Guided Asymmetric Fusion and Feature Hallucination for Multimodal Temporal Action Segmentation Under Incomplete Streams}},
+  author    = {Yang, Zhihao and Ji, Haoyu and Huang, Wenze and Gao, Yu and Liu, Xueting and Tang, Ziyang and Guo, Jinbin and Ren, Weihong and Wang, Zhiyong and Liu, Honghai},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
+
 ## Acknowledgments
 
-The implementation adapts encoder components from ASFormer, DiffAct, DeST and TRGNet. The original [project license](LICENSE) and available upstream license files for [ASFormer](licenses/ASFormer.txt), [DiffAct](licenses/DiffAct.txt) and [DeST](licenses/DeST.txt) are retained.
+We adapted the RGB encoders from [ASFormer](https://github.com/ChinaYi/ASFormer) and [DiffAct](https://github.com/Finspire13/DiffAct) and the skeleton encoders from [DeST](https://github.com/lyhisme/DeST) and [TRG-Net](https://github.com/HaoyuJi/TRG-Net). We thank the authors for sharing their code.
+
+The original [project license](LICENSE) and the upstream licenses for [ASFormer](licenses/ASFormer.txt), [DiffAct](licenses/DiffAct.txt) and [DeST](licenses/DeST.txt) are included.
