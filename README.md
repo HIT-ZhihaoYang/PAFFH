@@ -192,6 +192,6 @@ If you use PAFFH in your research, please cite our paper.
 
 ## Acknowledgments
 
-We adapted the RGB encoders from [ASFormer](https://github.com/ChinaYi/ASFormer) and [DiffAct](https://github.com/Finspire13/DiffAct) and the skeleton encoders from [DeST](https://github.com/lyhisme/DeST) and [TRG-Net](https://github.com/HaoyuJi/TRG-Net). We thank the authors for sharing their code.
+We adapted the RGB encoders from [ASFormer](https://github.com/ChinaYi/ASFormer) and [DiffAct](https://github.com/Finspire13/DiffAct) and the skeleton encoders from [DeST](https://github.com/lyhisme/DeST) and [TRG-Net](https://github.com/HaoyuJi/TRG-Net). We adapted the segment-level contrastive learning code from [LaSA](https://github.com/HaoyuJi/LaSA). We thank the authors for sharing their code.
 
 The original [project license](LICENSE) and the upstream licenses for [ASFormer](licenses/ASFormer.txt), [DiffAct](licenses/DiffAct.txt) and [DeST](licenses/DeST.txt) are included.
